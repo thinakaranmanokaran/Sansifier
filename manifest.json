@@ -1,0 +1,38 @@
+{
+    "manifest_version": 3,
+    "name": "Sans-ifier",
+    "description": "Easily change the font of any website to a clean, modern Sans-serif style for better readability. Developed by Thinakaran Manokaran.",
+    "version": "1.0",
+    "author": "Thinakaran Manokaran",
+    "icons": {
+        "16": "icons/icon16.png",
+        "48": "icons/icon48.png",
+        "128": "icons/icon128.png"
+    },
+    "action": {
+        "default_icon": {
+            "16": "icons/icon16.png",
+            "48": "icons/icon48.png",
+            "128": "icons/icon128.png"
+        },
+        "default_popup": "popup.html",
+        "default_title": "Sans-ifier"
+    },
+    "permissions": [
+        "activeTab",
+        "scripting"
+    ],
+    "background": {
+        "service_worker": "background.js"
+    },
+    "content_scripts": [
+        {
+            "matches": [
+                "<all_urls>"
+            ],
+            "js": [
+                "content_script.js"
+            ]
+        }
+    ]
+}
